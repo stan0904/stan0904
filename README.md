@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently majoring in Computer Engineering.<br>I'm a third-year student at VNU-HCM, HCMUT.<br>I'm working on ESP32, Arduino, and STM32.<br>I'm looking for a job in Embedded Systems and IoT, or AIoT.<br>Contact me via:<br>My personal email: phamgiakhiem94@gmail.com<br>My university email: khiem.phamgia9404@hcmut.edu.vn
+I'm currently majoring in Computer Engineering.<br>I'm a final-year student at VNU-HCM, HCMUT.<br>I'm working on ESP32, Arduino, and STM32.<br>I'm looking for a job in Embedded Systems and IoT, or AIoT.<br>Contact me via:<br>My personal email: phamgiakhiem94@gmail.com<br>My university email: khiem.phamgia9404@hcmut.edu.vn
 
 
 ## 🌐 Socials:
